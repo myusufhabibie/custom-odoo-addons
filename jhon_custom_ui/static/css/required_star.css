@@ -1,0 +1,11 @@
+.o_field_widget.o_required_modifier {
+  position: relative;
+}
+
+.o_field_widget.o_required_modifier::before {
+  content: "*";
+  position: absolute;
+  left: -12px; /* adjust so it appears next to the label */
+  color: red;
+  font-weight: bold;
+}

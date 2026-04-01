@@ -1,0 +1,4 @@
+# Ignore python cache folders everywhere
+__pycache__
+**/__pycache__/
+*.pyc

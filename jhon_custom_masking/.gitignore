@@ -1,0 +1,10 @@
+# lms_innovation/.gitignore
+
+# Ignore Python byte‐code cache in controllers and models
+controllers/**/__pycache__/
+models/**/__pycache__/
+__pycache__/
+
+# (Optional) Also ignore any .pyc/.pyo files in those folders
+controllers/**/*.py[cod]
+models/**/*.py[cod]

@@ -1,0 +1,18 @@
+/* Always show username fully */
+.o_main_navbar .oe_topbar_name {
+    display: inline-block !important;
+    max-width: none !important;
+    white-space: normal !important;
+    overflow: visible !important;
+    text-overflow: unset !important;
+}
+
+/* Hide DB name by default */
+.o_main_navbar .oe_topbar_name mark {
+    display: none !important;
+}
+
+/* Show DB name only when in debug mode */
+body.o_debug .o_main_navbar .oe_topbar_name mark {
+    display: inline !important;
+}

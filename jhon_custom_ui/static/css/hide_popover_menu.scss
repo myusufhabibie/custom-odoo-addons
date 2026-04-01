@@ -1,0 +1,12 @@
+/* Keep only My Profile and Log out in the Odoo dropdown */
+.o_popover {
+  .o-dropdown-item[data-menu="documentation"],
+  .o-dropdown-item[data-menu="support"],
+  .o-dropdown-item[data-menu="shortcuts"],
+  .o-dropdown-item[data-menu="web_tour.tour_enabled"],
+  .o-dropdown-item[data-menu="install_pwa"],  
+  .o-dropdown-item[data-menu="account"],
+  .dropdown-divider {
+    display: none !important;
+  }
+}

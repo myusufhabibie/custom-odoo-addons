@@ -1,0 +1,7 @@
+/* Only affect breadcrumbs inside list/kanban views */
+.o_list_view .o_control_panel_breadcrumbs .o_last_breadcrumb_item span.min-w-0.text-truncate,
+.o_kanban_view .o_control_panel_breadcrumbs .o_last_breadcrumb_item span.min-w-0.text-truncate {
+    text-overflow: unset !important;
+    white-space: normal !important;
+    overflow: visible !important;
+}

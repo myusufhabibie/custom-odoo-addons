@@ -1,0 +1,60 @@
+<odoo>
+  <data>
+    <!-- explicit list view definition -->
+<!--
+    <record model="ir.ui.view" id="storage_s3.list">
+      <field name="name">storage_s3 list</field>
+      <field name="model">storage_s3.storage_s3</field>
+      <field name="arch" type="xml">
+        <list>
+          <field name="name"/>
+          <field name="value"/>
+          <field name="value2"/>
+        </list>
+      </field>
+    </record>
+-->
+
+    <!-- actions opening views on models -->
+<!--
+    <record model="ir.actions.act_window" id="storage_s3.action_window">
+      <field name="name">storage_s3 window</field>
+      <field name="res_model">storage_s3.storage_s3</field>
+      <field name="view_mode">list,form</field>
+    </record>
+-->
+
+    <!-- server action to the one above -->
+<!--
+    <record model="ir.actions.server" id="storage_s3.action_server">
+      <field name="name">storage_s3 server</field>
+      <field name="model_id" ref="model_storage_s3_storage_s3"/>
+      <field name="state">code</field>
+      <field name="code">
+        action = {
+          "type": "ir.actions.act_window",
+          "view_mode": "list,form",
+          "res_model": model._name,
+        }
+      </field>
+    </record>
+-->
+
+    <!-- Top menu item -->
+<!--
+    <menuitem name="storage_s3" id="storage_s3.menu_root"/>
+-->
+    <!-- menu categories -->
+<!--
+    <menuitem name="Menu 1" id="storage_s3.menu_1" parent="storage_s3.menu_root"/>
+    <menuitem name="Menu 2" id="storage_s3.menu_2" parent="storage_s3.menu_root"/>
+-->
+    <!-- actions -->
+<!--
+    <menuitem name="List" id="storage_s3.menu_1_list" parent="storage_s3.menu_1"
+              action="storage_s3.action_window"/>
+    <menuitem name="Server to list" id="storage_s3" parent="storage_s3.menu_2"
+              action="storage_s3.action_server"/>
+-->
+  </data>
+</odoo>
